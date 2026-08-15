@@ -1,13 +1,13 @@
 /**
- * 衡律法律事務所 — 共用 Navigation & Footer
+ * 岸析法律事務所 — 共用 Navigation & Footer
  * 所有頁面引入此檔，自動注入 nav / footer，並標記 active 連結。
  */
 
 (function () {
   // Nav：橫式 logo（icon + 文字）去背
-  const LOGO_NAV = `<svg viewBox="0 0 36 36" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink:0"><line x1="18" y1="5" x2="18" y2="29" stroke="#1B2B4B" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="11" x2="32" y2="11" stroke="#1B2B4B" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="11" r="2.5" fill="#8B7355"/><line x1="7" y1="11" x2="7" y2="20" stroke="#1B2B4B" stroke-width="1.2" stroke-linecap="round"/><path d="M3 20 Q7 24 11 20" stroke="#1B2B4B" stroke-width="1.5" fill="none" stroke-linecap="round"/><line x1="29" y1="11" x2="29" y2="20" stroke="#1B2B4B" stroke-width="1.2" stroke-linecap="round"/><path d="M25 20 Q29 24 33 20" stroke="#1B2B4B" stroke-width="1.5" fill="none" stroke-linecap="round"/><polygon points="13,29 23,29 18,22" fill="#1B2B4B"/></svg><span style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Noto Serif TC',Georgia,serif;font-size:15px;font-weight:600;color:#1B2B4B;letter-spacing:.07em;line-height:1.1">衡律法律事務所</span><span style="font-size:9px;letter-spacing:.2em;color:#8B7355;text-transform:uppercase;font-family:Georgia,serif;line-height:1">Henglü Law Office</span></span>`;
+  const LOGO_NAV = `<svg viewBox="0 0 36 36" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink:0"><line x1="18" y1="5" x2="18" y2="29" stroke="#1B2B4B" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="11" x2="32" y2="11" stroke="#1B2B4B" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="11" r="2.5" fill="#8B7355"/><line x1="7" y1="11" x2="7" y2="20" stroke="#1B2B4B" stroke-width="1.2" stroke-linecap="round"/><path d="M3 20 Q7 24 11 20" stroke="#1B2B4B" stroke-width="1.5" fill="none" stroke-linecap="round"/><line x1="29" y1="11" x2="29" y2="20" stroke="#1B2B4B" stroke-width="1.2" stroke-linecap="round"/><path d="M25 20 Q29 24 33 20" stroke="#1B2B4B" stroke-width="1.5" fill="none" stroke-linecap="round"/><polygon points="13,29 23,29 18,22" fill="#1B2B4B"/></svg><span style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Noto Serif TC',Georgia,serif;font-size:15px;font-weight:600;color:#1B2B4B;letter-spacing:.07em;line-height:1.1">岸析法律事務所</span><span style="font-size:9px;letter-spacing:.2em;color:#8B7355;text-transform:uppercase;font-family:Georgia,serif;line-height:1">ANHSI Law Office</span></span>`;
   // Footer：1:1 icon mark 去背（白色版）
-  const LOGO_ICON = `<svg viewBox="0 0 36 36" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink:0"><line x1="18" y1="5" x2="18" y2="29" stroke="rgba(255,255,255,.8)" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="11" x2="32" y2="11" stroke="rgba(255,255,255,.8)" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="11" r="2.5" fill="#B09A78"/><line x1="7" y1="11" x2="7" y2="20" stroke="rgba(255,255,255,.8)" stroke-width="1.2" stroke-linecap="round"/><path d="M3 20 Q7 24 11 20" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/><line x1="29" y1="11" x2="29" y2="20" stroke="rgba(255,255,255,.8)" stroke-width="1.2" stroke-linecap="round"/><path d="M25 20 Q29 24 33 20" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/><polygon points="13,29 23,29 18,22" fill="rgba(255,255,255,.8)"/></svg><span style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Noto Serif TC',Georgia,serif;font-size:14px;font-weight:600;color:rgba(255,255,255,.85);letter-spacing:.07em;line-height:1.1">衡律法律事務所</span><span style="font-size:9px;letter-spacing:.2em;color:#B09A78;text-transform:uppercase;font-family:Georgia,serif;line-height:1">Henglü Law Office</span></span>`;
+  const LOGO_ICON = `<svg viewBox="0 0 36 36" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink:0"><line x1="18" y1="5" x2="18" y2="29" stroke="rgba(255,255,255,.8)" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="11" x2="32" y2="11" stroke="rgba(255,255,255,.8)" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="11" r="2.5" fill="#B09A78"/><line x1="7" y1="11" x2="7" y2="20" stroke="rgba(255,255,255,.8)" stroke-width="1.2" stroke-linecap="round"/><path d="M3 20 Q7 24 11 20" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/><line x1="29" y1="11" x2="29" y2="20" stroke="rgba(255,255,255,.8)" stroke-width="1.2" stroke-linecap="round"/><path d="M25 20 Q29 24 33 20" stroke="rgba(255,255,255,.8)" stroke-width="1.5" fill="none" stroke-linecap="round"/><polygon points="13,29 23,29 18,22" fill="rgba(255,255,255,.8)"/></svg><span style="display:flex;flex-direction:column;gap:2px"><span style="font-family:'Noto Serif TC',Georgia,serif;font-size:14px;font-weight:600;color:rgba(255,255,255,.85);letter-spacing:.07em;line-height:1.1">岸析法律事務所</span><span style="font-size:9px;letter-spacing:.2em;color:#B09A78;text-transform:uppercase;font-family:Georgia,serif;line-height:1">ANHSI Law Office</span></span>`;
 
   // 本地 file:// 用相對路徑；GitHub Pages 子路徑用 repo prefix
   const ROOT = (() => {
@@ -26,7 +26,7 @@
 
   const NAV_LINKS = [
     { path: '/index.html',    label: '首頁',     key: 'index'    },
-    { path: '/about.html',    label: '關於衡律',  key: 'about'    },
+    { path: '/about.html',    label: '關於岸析',  key: 'about'    },
     { path: '/services.html', label: '服務項目',  key: 'services' },
     { path: '/cases.html',    label: '案例分享',  key: 'cases'    },
     { path: '/faq.html',      label: '常見問題',  key: 'faq'      },
@@ -59,7 +59,7 @@
     nav.setAttribute('aria-label', '主選單');
     nav.innerHTML = `
       <div class="container nav-inner">
-        <a href="${href('/index.html')}" class="nav-logo" aria-label="衡律法律事務所首頁">
+        <a href="${href('/index.html')}" class="nav-logo" aria-label="岸析法律事務所首頁">
           ${LOGO_NAV}
         </a>
         <ul class="nav-links" id="nav-menu" role="list">${linksHtml}</ul>
@@ -96,7 +96,7 @@
         <nav class="footer-nav" aria-label="頁尾連結">${linksHtml}</nav>
         <div class="footer-right">
           <a href="${href('/contact.html')}" class="footer-cta">預約免費諮詢 →</a>
-          <p class="footer-copy">© 2024 衡律法律事務所<br/>ALL RIGHTS RESERVED.</p>
+          <p class="footer-copy">© 2024 岸析法律事務所<br/>ALL RIGHTS RESERVED.</p>
         </div>
       </div>
       <div class="footer-bottom">
