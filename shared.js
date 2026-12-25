@@ -96,12 +96,12 @@
         <nav class="footer-nav" aria-label="頁尾連結">${linksHtml}</nav>
         <div class="footer-right">
           <a href="${href('/contact.html')}" class="footer-cta">預約免費諮詢 →</a>
-          <p class="footer-copy">© 2024 岸析法律事務所<br/>ALL RIGHTS RESERVED.</p>
+          <p class="footer-copy">© 2026 岸析法律事務所（概念作品）</p>
         </div>
       </div>
       <div class="footer-bottom">
         <div class="container">
-          <span>網站設計：橋序創研 BridgeSeqLab</span>
+          <span>本網站為橋序創研（BridgeSeq Lab）的概念設計作品，事務所、人物、案例與數據皆為虛構，僅供展示設計。 設計與製作：<a href="https://www.bridgeseqlab.com" target="_blank" rel="noopener">橋序創研 BridgeSeq Lab</a></span>
           <span><a href="${href('/faq.html')}">常見問題</a> · <a href="#">隱私政策</a> · <a href="#">免責聲明</a></span>
         </div>
       </div>`;
