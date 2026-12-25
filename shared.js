@@ -199,7 +199,7 @@
       .footer-bottom .container {
         display: flex; justify-content: space-between; align-items: center;
         max-width: 1180px; margin: 0 auto;
-        font-size: 0.7rem; color: rgba(255,255,255,0.25);
+        font-size: 0.7rem; color: rgba(255,255,255,0.45);
       }
       .footer-bottom a { color: rgba(255,255,255,0.3); text-decoration: none; }
       .footer-bottom a:hover { color: #B09A78; }
